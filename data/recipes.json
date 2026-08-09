@@ -314,5 +314,33 @@
       "Tambahkan 150 ml air untuk dilusi, sajikan."
     ],
     "notes": "Pasang plunger segera setelah menuang air agar tidak menetes sebelum waktunya. Total cup 400ml dengan profil rasa yang bersih dan seimbang."
+  },
+  {
+    "id": 15,
+    "title": "Hario Switch Iced Coffee (Flash Chill)",
+    "category": "kopi",
+    "image": "",
+    "time": "6 menit",
+    "servings": "1 gelas",
+    "difficulty": "Sedang",
+    "nutrition": { "calories": 10, "protein": 0, "carbs": 2, "fat": 0 },
+    "tags": ["kopi", "iced coffee", "hario switch", "flash chill"],
+    "ingredients": [
+      "20 gram kopi giling agak halus (Timemore Chestnut C2: mulai ~12-15 klik, sesuaikan rasa)",
+      "150 gram es batu",
+      "200 ml air panas 96-99°C"
+    ],
+    "steps": [
+      "Bilas Switch dengan air panas, buang airnya. Posisikan switch \"terbuka\" (ditekan turun).",
+      "Isi decanter dengan 150 gram es, lalu pasang Switch di atasnya.",
+      "Masukkan 20 gram kopi giling, ratakan permukaannya.",
+      "Tuang 50 ml air, swirl, tunggu sampai 0:45.",
+      "Tuang 50 ml air lagi (total 100 ml), biarkan mengalir turun.",
+      "Di menit 1:30, kunci Switch (dorong ke posisi atas).",
+      "Tuang 100 ml air (total 200 ml), tunggu sampai 2:30.",
+      "Di menit 2:30-2:45, buka Switch (dorong ke bawah) agar kopi mengalir turun. Selesai sekitar 3:00-3:30.",
+      "Swirl decanter, lalu sajikan."
+    ],
+    "notes": "Rasio seduh 1:10 (lebih pekat dari biasanya) karena akan diencerkan oleh es, sehingga pakai gilingan lebih halus dan air lebih panas agar ekstraksi tetap pas. Cocok untuk light-medium roast single origin, tapi bisa pakai kopi apa saja. Setting grinder lain sebagai referensi: Fellow Opus 4.3, Fellow Ode Gen 2 range 4-5, Baratza Encore ESP 25-30 klik, Timemore C3 12-14 klik — untuk Chestnut C2 belum ada angka resmi, jadi mulai dari estimasi di atas dan sesuaikan."
   }
 ]
