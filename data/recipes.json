@@ -368,5 +368,30 @@
       "3:00: Air seharusnya sudah habis mengalir melalui medium-coarse grounds Timemore C2. Sajikan."
     ],
     "notes": "Metode 4:6 hybrid Testsu Katusya yang presisi dengan timing spesifik. Air pertama 92°C dalam fase immersion (0:00-1:15), kemudian air kedua 70°C dalam fase percolation setelah switch dikunci. Total waktu seduh 3 menit dengan hasil rasa yang seimbang dan clean."
+  },
+  {
+    "id": 17,
+    "title": "Simple Aeropress (No Scale)",
+    "category": "kopi",
+    "image": "",
+    "time": "3 menit",
+    "servings": "1 gelas",
+    "difficulty": "Mudah",
+    "nutrition": { "calories": 10, "protein": 0, "carbs": 2, "fat": 0 },
+    "tags": ["kopi", "aeropress", "travel", "no scale"],
+    "ingredients": [
+      "15 gram kopi giling medium-fine (mulai dari 16-18 klik Timemore Chestnut C2, sesuaikan rasa)",
+      "Air panas secukupnya hingga garis angka \"4\" pada chamber AeroPress (±240ml, rasio 1:16)"
+    ],
+    "steps": [
+      "Pasang filter paper, basahi sebentar pakai air panas lalu buang air bilasannya.",
+      "Pasang AeroPress di atas cup, masukkan 15g kopi giling ke chamber.",
+      "Tuang air panas (±85-90°C) sampai tepat di garis angka \"4\" pada chamber.",
+      "Aduk pakai paddle/sendok selama 5-10 detik, pastikan semua kopi basah merata.",
+      "Pasang plunger, tekan sedikit untuk membuat seal (jangan ditekan penuh dulu).",
+      "Diamkan/steep selama 1,5-2 menit.",
+      "Tekan plunger perlahan dan konsisten sampai terdengar suara \"sssh\", total sekitar 20-30 detik."
+    ],
+    "notes": "Resep travel yang nggak perlu timbangan air — pakai patokan garis angka di chamber AeroPress sebagai pengganti takaran ml. Kalau hasilnya terlalu strong, encerkan dengan air panas tambahan di cup (americano-style). Grind setting Timemore C2: turunkan klik (lebih halus) kalau rasa asam/encer, naikkan klik (lebih kasar) kalau rasa pahit/sepet."
   }
 ]
